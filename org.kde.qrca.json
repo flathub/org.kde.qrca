@@ -164,8 +164,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/qrca-26.08.3.tar.xz",
-                    "sha256": "a68586780d3ca405855ab9fe9147882c1ebf9e44d6e2a9d1450072265cd70fa0",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/qrca-26.12.0.tar.xz",
+                    "sha256": "e8be08e953d762f21886521e940c03f37782660baca4f4fd8075ea3c1cd5f6a3",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
